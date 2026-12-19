@@ -511,6 +511,70 @@
       }
     }
   },
+  "empyreansojourn": {
+    "setName": "Empyrean Sojourn",
+    "GOOD": "EmpyreanSojourn",
+    "normalizedName": "empyreansojourn",
+    "artifacts": {
+      "goblet": {
+        "artifactName": "Goblet of Vernal Splendor",
+        "GOOD": "GobletOfVernalSplendor",
+        "normalizedName": "gobletofvernalsplendor"
+      },
+      "plume": {
+        "artifactName": "Plume of the Crystal Rill",
+        "GOOD": "PlumeOfTheCrystalRill",
+        "normalizedName": "plumeofthecrystalrill"
+      },
+      "circlet": {
+        "artifactName": "Circlet of the Sunlit Firmament",
+        "GOOD": "CircletOfTheSunlitFirmament",
+        "normalizedName": "circletofthesunlitfirmament"
+      },
+      "flower": {
+        "artifactName": "Blossom of the Ephemeral Dawn",
+        "GOOD": "BlossomOfTheEphemeralDawn",
+        "normalizedName": "blossomoftheephemeraldawn"
+      },
+      "sands": {
+        "artifactName": "Sundial of the Lingering Hours",
+        "GOOD": "SundialOfTheLingeringHours",
+        "normalizedName": "sundialofthelingeringhours"
+      }
+    }
+  },
+  "epochaladvent": {
+    "setName": "Epochal Advent",
+    "GOOD": "EpochalAdvent",
+    "normalizedName": "epochaladvent",
+    "artifacts": {
+      "goblet": {
+        "artifactName": "Chalice of Steadfastness",
+        "GOOD": "ChaliceOfSteadfastness",
+        "normalizedName": "chaliceofsteadfastness"
+      },
+      "plume": {
+        "artifactName": "Pinion of Ordained Duty",
+        "GOOD": "PinionOfOrdainedDuty",
+        "normalizedName": "pinionofordainedduty"
+      },
+      "circlet": {
+        "artifactName": "Crown of Righteousness",
+        "GOOD": "CrownOfRighteousness",
+        "normalizedName": "crownofrighteousness"
+      },
+      "flower": {
+        "artifactName": "Blossom of Grace",
+        "GOOD": "BlossomOfGrace",
+        "normalizedName": "blossomofgrace"
+      },
+      "sands": {
+        "artifactName": "Sundial of the Everfaithful",
+        "GOOD": "SundialOfTheEverfaithful",
+        "normalizedName": "sundialoftheeverfaithful"
+      }
+    }
+  },
   "finaleofthedeepgalleries": {
     "setName": "Finale of the Deep Galleries",
     "GOOD": "FinaleOfTheDeepGalleries",
