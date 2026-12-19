@@ -102,6 +102,8 @@ export enum SetKey {
   DisenchantmentInDeepShadow = 'DisenchantmentInDeepShadow',
   ScarletProof = 'ScarletProof',
   HeartOfTheFurnace = 'HeartOfTheFurnace',
+  EmpyreanSojourn = 'EmpyreanSojourn',
+  EpochalAdvent = 'EpochalAdvent',
 }
 
 export interface SubStat {
